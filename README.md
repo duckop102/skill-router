@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="skill-router: nhắc AI chọn đúng skill, hiện skill đang dùng trên status line" width="100%">
+  <img src="assets/banner.gif" alt="skill-router: a pixel-art night rail junction under the Milky Way, a lit express crossing a viaduct as the signal turns green for its route, under the title and the line: the right skill for every task, shown on the status line" width="100%">
 </p>
 
 <p align="center">
@@ -127,3 +127,8 @@ skill-router/
 > Có skill mới? Thêm một dòng vào `skill-routes.md`. Không cần sửa plugin.
 
 Xem [`CHANGELOG.md`](CHANGELOG.md) để biết lịch sử thay đổi.
+
+<div align="center">
+<br/>
+<sub>Built for <a href="https://claude.com/claude-code">Claude Code</a> · Banner: original generated pixel art; text in <a href="https://fonts.google.com/specimen/Workbench">Workbench</a> and <a href="https://fonts.google.com/specimen/Jersey+10">Jersey 10</a> (OFL)</sub>
+</div>
